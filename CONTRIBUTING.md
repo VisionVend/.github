@@ -4,40 +4,50 @@ This file lives in the VisionVend `.github` repo, so it is the default
 contributing guide for every VisionVend org repo that does not define its
 own. A repo's own `CONTRIBUTING.md` always takes precedence over this one.
 
-## Ground rules
+Thanks for your interest in VisionVend. The guidance below applies to
+anyone filing an issue or proposing a change in a VisionVend repository.
 
-- **VisionVend repos are private.** Do not publish, mirror, or share repo
-  contents outside the org without 's explicit approval.
-- **No commits, pushes, deploys, or external messages ship on silence.**
-  Every change of that kind needs 's explicit word first.
-- **Never permanently delete files on his machines** — move to Trash only;
-   empties the Trash himself. Never delete a repo, and never delete a
-  repo name that might be a transfer redirect (deleting the old name can
-  delete the repo itself — see the `vv-capture` / `vv-capture-fork-legacy`
-  and `visionvend-cam` redirect cases).
-- **Verify before asserting.** Show actual command output, not a claim, for
-  anything  will act on. Check the standing notes before asking him
-  to do something by hand.
-- **No secrets in code, docs, or commit messages.** Credentials go through
-  the Secure Vault only. If you find a secret in history, report it and
-  rotate it — archiving or deleting does not remediate a committed secret.
-- **Backups before status changes.** Before archiving, unarchiving, or
-  renaming a repo, confirm at least two local copies plus GitHub exist.
+## Before you start
 
-## Workflow
+- **Check for an existing issue or discussion first.** If your idea or
+  the problem you found is already being tracked, add your information
+  there instead of opening a duplicate.
+- **For anything substantial, open an issue before writing code.**
+  Describe the problem or opportunity and the change you have in mind,
+  so the approach can be agreed before you invest time in it.
+- **Security problems are different.** Do not open a public issue for a
+  vulnerability — follow `SECURITY.md` instead.
 
-1. Work on a branch, never direct to `main` for anything non-trivial.
-2. Keep the diff scoped to what the commit message describes — a message
-   must describe only what its diff actually does.
-3. Update the affected README/docs in the same change, not as a follow-up.
-4. If a repo is archived, do not edit it in place: an archived-repo fix
-   needs an approved unarchive → edit → re-archive cycle.
-5. When a repo is created or archived, update the repo table in
-   `profile/README.md` in this repo in the same batch — the table rotted
-   in six days in October 2026 because that step was skipped.
+## Proposing a change
 
-## Reporting problems
+1. Fork the repository, or create a branch if you have write access.
+2. Keep the change focused: one concern per pull request, with a commit
+   history that describes what each commit actually does.
+3. Match the style, structure, and conventions of the code around your
+   change.
+4. Update any documentation your change affects in the same pull
+   request, not as a follow-up.
+5. Describe your change in the pull request using the pull request
+   template: what changed, why, and how you verified it — including the
+   actual output of any checks or tests you ran.
+6. Be responsive to review. Changes may be requested before a pull
+   request can be merged, and maintainers may decline changes that do
+   not fit the project's direction.
 
-Open an issue in the affected repo using its issue template (or this
-repo's default templates if it has none). Security problems go through
-`SECURITY.md`, not a public issue.
+## Reporting bugs
+
+Open an issue using the bug report template. Include the repository and
+version or commit, clear steps to reproduce, the output you actually
+observed, and what you expected to happen. Redact anything sensitive
+from logs or screenshots before posting them.
+
+## Conduct and licensing
+
+- Participation in VisionVend repositories is covered by the org
+  `CODE_OF_CONDUCT.md`.
+- Do not include credentials, private keys, tokens, or other secrets in
+  issues, pull requests, code, or documentation.
+- By contributing, you agree that your contribution may be used under
+  the license of the repository you contributed to. A repository's own
+  `LICENSE` file governs that repository; if a repository has no
+  `LICENSE` file, ask before reusing its code elsewhere.

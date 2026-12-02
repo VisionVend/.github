@@ -6,24 +6,28 @@ own. A repo's own `SECURITY.md` always takes precedence over this one.
 
 ## Reporting a vulnerability
 
-Do **not** open a public issue for a security problem. Report it privately
-to the org owner via the business contact in `profile/README.md`
-(email info@vision-vend.com). Include the repo, the affected version or
-commit, and steps to reproduce if you have them.
+Do **not** open a public issue for a security problem.
 
-## Scope notes for this org
+Report it privately by email to **info@vision-vend.com**. Please
+include:
 
-- VisionVend repos are currently private, which limits exposure but does
-  not make a repo secret-free: a secret committed to history stays
-  committed. If a secret is found in history, rotate it; archiving or
-  deleting a repo does not remediate it.
-- Several VisionVend services run on LAN/Tailscale networks with
-  unauthenticated endpoints by default (hub dashboards, camera bridges,
-  training consoles). Reports about authentication on those surfaces are
-  in scope and welcome, even when the service is "LAN-only" by design.
-- Device hardening counts too: if a flashed board or deployed kit still
-  runs a default or placeholder credential, report it as a device issue,
-  not just a repo issue.
-- Supported versions: there is no published release-support window for
-  these repos. Report against the current `main` branch unless the issue
-  is specific to a deployed kit or tagged release — say which.
+- The affected repository, and the version, release, or commit if you
+  know it
+- A description of the vulnerability and its potential impact
+- Steps to reproduce, a proof of concept, or any logs that help
+  demonstrate the issue — with any secrets redacted
+
+We will acknowledge your report, investigate, and keep you updated as
+we work on a fix. Please give us a reasonable opportunity to address
+the issue before disclosing it publicly, and we will credit reporters
+who wish to be named once a fix is released.
+
+## Scope
+
+This policy covers the software published in VisionVend repositories.
+Please report against the current `main` branch, or say which release
+or deployed version is affected if the issue is specific to one.
+
+Reports about the security of third-party software that VisionVend
+repositories depend on are best sent to that software's own maintainers
+as well, so the fix can land upstream.
