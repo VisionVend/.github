@@ -15,12 +15,12 @@ include:
   know it
 - A description of the vulnerability and its potential impact
 - Steps to reproduce, a proof of concept, or any logs that help
-  demonstrate the issue — with any secrets redacted
+  demonstrate the issue, with any secrets redacted
 
-We will acknowledge your report, investigate, and keep you updated as
-we work on a fix. Please give us a reasonable opportunity to address
-the issue before disclosing it publicly, and we will credit reporters
-who wish to be named once a fix is released.
+Reports are acknowledged and investigated, and reporters receive updates
+during remediation. Reporters are requested to allow a reasonable
+opportunity for remediation before public disclosure. Reporters who wish
+to be named are credited once a fix is released.
 
 ## Scope
 

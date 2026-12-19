@@ -2,7 +2,7 @@
 
 ## Project overview for agents
 
-Languages identified from repository files: No source language was identified from repository files.. Manifests present: No package manifest is present at the repository root..
+Languages identified from repository files: No source language was identified from repository files. Manifests present: No package manifest is present at the repository root.
 
 ## Build, test, and verification commands
 

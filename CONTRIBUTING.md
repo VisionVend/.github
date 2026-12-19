@@ -4,7 +4,7 @@ This file lives in the VisionVend `.github` repo, so it is the default
 contributing guide for every VisionVend org repo that does not define its
 own. A repo's own `CONTRIBUTING.md` always takes precedence over this one.
 
-Thanks for your interest in VisionVend. The guidance below applies to
+The guidance below applies to
 anyone filing an issue or proposing a change in a VisionVend repository.
 
 ## Before you start
@@ -16,7 +16,7 @@ anyone filing an issue or proposing a change in a VisionVend repository.
   Describe the problem or opportunity and the change you have in mind,
   so the approach can be agreed before you invest time in it.
 - **Security problems are different.** Do not open a public issue for a
-  vulnerability — follow `SECURITY.md` instead.
+  vulnerability; follow [the security policy](./SECURITY.md) instead.
 
 ## Proposing a change
 
@@ -28,8 +28,8 @@ anyone filing an issue or proposing a change in a VisionVend repository.
 4. Update any documentation your change affects in the same pull
    request, not as a follow-up.
 5. Describe your change in the pull request using the pull request
-   template: what changed, why, and how you verified it — including the
-   actual output of any checks or tests you ran.
+   template: what changed, why, and how verification was performed,
+   including the actual output of any checks or tests that were run.
 6. Be responsive to review. Changes may be requested before a pull
    request can be merged, and maintainers may decline changes that do
    not fit the project's direction.
@@ -47,7 +47,11 @@ from logs or screenshots before posting them.
   `CODE_OF_CONDUCT.md`.
 - Do not include credentials, private keys, tokens, or other secrets in
   issues, pull requests, code, or documentation.
-- By contributing, you agree that your contribution may be used under
-  the license of the repository you contributed to. A repository's own
+- Contributions may be used under the license of the repository
+  contributed to. A repository's own
   `LICENSE` file governs that repository; if a repository has no
   `LICENSE` file, ask before reusing its code elsewhere.
+
+## Documentation rules
+
+Contributions MUST follow [the agent handbook](./AGENTS.md) and [the documentation rules](./docs/DOCUMENTATION_RULES.md).

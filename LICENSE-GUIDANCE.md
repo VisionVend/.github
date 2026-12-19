@@ -1,15 +1,15 @@
 # License guidance (org-wide note, not a license)
 
 This file is guidance only. **It does not license anything.** There is no
-org-wide LICENSE file in this repo on purpose: VisionVend repositories
+org-wide LICENSE file in this repository: VisionVend repositories
 have different licensing postures, and a single blanket license pasted
 here would misdescribe most of them.
 
 Rules:
 
 1. **A repo's own LICENSE file governs that repo.** If a repo has no
-   LICENSE file, its code is not open-source by default — do not treat it
-   as licensed, and do not copy it elsewhere without the org owner's
+   LICENSE file, its code is not open-source by default; it MUST NOT be treated
+   as licensed, and it MUST NOT be copied elsewhere without maintainer
    approval.
 2. **Do not add a LICENSE file to this `.github` repo** expecting it to
    apply org-wide. GitHub does not inherit a LICENSE from the `.github`

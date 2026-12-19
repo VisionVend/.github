@@ -1,6 +1,6 @@
 # .github
 
-This repository contains the source files and documentation for the .github project.
+This repository contains the organization profile and community health files for the VisionVend organization.
 
 Primary directories: `.github/`, `docs/`, `profile/`.
 
