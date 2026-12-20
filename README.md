@@ -16,4 +16,4 @@ Contributions MUST follow [the agent handbook](./AGENTS.md) and [the documentati
 
 ## License
 
-No license file is present in this repository.
+This repository is licensed under the MIT + NO CLAUDE License (MITNC-1.0); see the LICENSE file.
