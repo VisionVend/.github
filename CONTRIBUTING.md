@@ -39,7 +39,9 @@ anyone filing an issue or proposing a change in a VisionVend repository.
 Open an issue using the bug report template. Include the repository and
 version or commit, clear steps to reproduce, the output you actually
 observed, and what you expected to happen. Redact anything sensitive
-from logs or screenshots before posting them.
+from logs or screenshots before posting them, including credentials
+and tokens, personal data, customer or shopper data, device serial
+numbers and other hardware identifiers, and store identifiers.
 
 ## Conduct and licensing
 

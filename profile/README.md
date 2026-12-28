@@ -42,6 +42,8 @@ No queue, no till, no waiting for opening hours — and the store owner sees eve
 - Restock on your own schedule; the case sells in between.
 - Every transaction is accounted for — what sold, and when.
 
+Visit [vision-vend.com](https://vision-vend.com) for the product site.
+
 ---
 
 **VisionVend — the store that never closes.**
