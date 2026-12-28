@@ -44,6 +44,8 @@ No queue, no till, no waiting for opening hours — and the store owner sees eve
 
 Visit [vision-vend.com](https://vision-vend.com) for the product site.
 
+Security: do not open a public issue for a vulnerability. Report it privately following [the security policy](https://github.com/VisionVend/.github/blob/main/SECURITY.md), which gives the reporting contact, **info@vision-vend.com**.
+
 ---
 
 **VisionVend — the store that never closes.**
