@@ -8,8 +8,14 @@ own. A repo's own `SECURITY.md` always takes precedence over this one.
 
 Do **not** open a public issue for a security problem.
 
-Report it privately by email to **info@vision-vend.com**. Please
-include:
+Report it privately, either:
+
+- Through GitHub private vulnerability reporting for the affected
+  repository, when that repository has it enabled (the "Report a
+  vulnerability" option under the repository's Security tab), or
+- By email to **info@vision-vend.com**.
+
+Please include:
 
 - The affected repository, and the version, release, or commit if you
   know it
@@ -21,6 +27,31 @@ Reports are acknowledged and investigated, and reporters receive updates
 during remediation. Reporters are requested to allow a reasonable
 opportunity for remediation before public disclosure. Reporters who wish
 to be named are credited once a fix is released.
+
+## Acknowledgement window
+
+- Reports are acknowledged within **3 business days** of receipt.
+- An initial assessment (whether the report is in scope and its
+  apparent severity) is provided within **5 business days** of receipt.
+- If no acknowledgement arrives within those windows, please re-send
+  the report to **info@vision-vend.com** and say it is a re-send.
+
+## Safe harbor
+
+Good-faith security research carried out under this policy is
+authorized. No legal action will be taken against a reporter for
+research that:
+
+- Follows this policy and is reported privately as described above
+- Makes a good-faith effort to avoid privacy violations, data
+  destruction, and interruption or degradation of services
+- Accesses only the minimum data needed to demonstrate the vulnerability
+- Gives a reasonable opportunity for remediation before any public
+  disclosure
+
+If a third party (for example, a hosting or platform provider) takes
+action over research that followed this policy, VisionVend will state
+that the research was authorized under this policy.
 
 ## Scope
 

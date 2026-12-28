@@ -6,7 +6,7 @@ This document defines mandatory, company-wide governance rules for creating, upd
 
 - **Scope of applicability:** These rules MUST apply to every documentation file in a repository, including `README.md`, root and subdirectory `AGENTS.md` files, `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, and all files under `docs/` (guides, API references, architecture notes, runbooks, tutorials, and Architecture Decision Records).
 - **Deterministic compliance:** Every normative directive in this ruleset uses imperative `MUST` or `MUST NOT` semantics. Automated coding agents and human contributors MUST enforce every rule deterministically without treating any requirement as optional advice.
-- **Missing-evidence principle:** Every technical claim, command, path, dependency, configuration key, version, and date MUST be verified directly against repository evidence (source code, package manifests, build files, CI configurations, git history, tags, releases, or verified repository documentation). When a fact cannot be derived from repository evidence, the author MUST state the neutral verifiable fact (for example, `No automated test suite is configured.`) or omit the statement entirely; the author MUST NOT guess, extrapolate, or fabricate information.
+- **Missing-evidence principle:** Every technical claim, command, path, dependency, configuration key, version, and date MUST be verified directly against repository evidence (source code, package manifests, build files, local verification configurations, git history, tags, releases, or verified repository documentation). When a fact cannot be derived from repository evidence, the author MUST state the neutral verifiable fact (for example, `No automated test suite is configured.`) or omit the statement entirely; the author MUST NOT guess, extrapolate, or fabricate information.
 
 ## 2. Definitions
 
@@ -86,12 +86,12 @@ Commit messages and pull request descriptions are explicitly out of scope for th
 
 - **Company repository standards:**
   - `README.md` MUST open with a factual summary of what the software does, its intended users, and its role within the company platform or product portfolio.
-  - Every command, version constraint, and configuration example MUST be copy-paste-ready and verified against actual repository manifests, scripts, and CI workflows.
+  - Every command, version constraint, and configuration example MUST be copy-paste-ready and verified against actual repository manifests, scripts, and local verification scripts.
   - `README.md` MUST NOT duplicate exhaustive specifications maintained in `docs/`; it MUST summarize primary workflows and link to deeper documentation.
   - `README.md` MUST NOT contain change logs, task histories, informal status annotations, personal references, or unverified roadmap claims.
 - **Required sections and canonical ordering:** Sections MUST appear in the following order. Optional sections MUST be omitted when not applicable and MUST follow these requirements when included.
   1. **Title and overview (Mandatory):** Single H1 project name followed by a 1–3 sentence factual overview.
-  2. **Prerequisites (Mandatory when external runtimes, SDKs, services, or system tools are required; omit only if zero external dependencies exist):** Exact versions derived from repository configuration files (for example, `.nvmrc`, `pyproject.toml`, `go.mod`, `Dockerfile`, or CI workflows).
+  2. **Prerequisites (Mandatory when external runtimes, SDKs, services, or system tools are required; omit only if zero external dependencies exist):** Exact versions derived from repository configuration files (for example, `.nvmrc`, `pyproject.toml`, `go.mod`, `Dockerfile`, or local verification scripts).
   3. **Installation (Mandatory):** Reproducible steps to clone, install dependencies, and build the project.
   4. **Usage (Mandatory):** Minimal, verified invocation examples covering primary CLI commands, library entry points, or service startup.
   5. **Configuration (Mandatory when environment variables, config files, or flags exist; Optional otherwise):** Structured table or list of keys, types, defaults, and required status verified from code or schemas, using synthetic placeholder values only.
@@ -107,7 +107,7 @@ Commit messages and pull request descriptions are explicitly out of scope for th
 - **Mandatory creation rule:**
   - Every repository MUST contain an `AGENTS.md` at the repository root. Subdirectory `AGENTS.md` files are optional; when created for a distinct package or service, they MUST add scope-specific operational value and MUST NOT contradict root `AGENTS.md` or this ruleset.
   - If root `AGENTS.md` is missing, the agent MUST create it BEFORE making or committing any other documentation change.
-  - Every command, path, dependency, and convention in `AGENTS.md` MUST be derived directly from actual repository artifacts (source files, manifests, task runners, linter configs, CI workflows, and verified docs). Agents MUST NOT invent or guess commands, scripts, paths, or conventions. Where a standard capability does not exist, the agent MUST state that neutral fact explicitly (for example, `No linter is configured.`) or omit the entry.
+  - Every command, path, dependency, and convention in `AGENTS.md` MUST be derived directly from actual repository artifacts (source files, manifests, task runners, linter configs, local verification scripts, and verified docs). Agents MUST NOT invent or guess commands, scripts, paths, or conventions. Where a standard capability does not exist, the agent MUST state that neutral fact explicitly (for example, `No linter is configured.`) or omit the entry.
   - `AGENTS.md` MUST describe the repository strictly as it exists today, never how it came to be. It MUST NOT contain requester names, personal infrastructure, edit logs, or summaries of prior tasks.
 - **Required sections:** Root `AGENTS.md` MUST include the following sections:
   1. **Project overview for agents:** Technical summary of languages, runtimes, frameworks, architecture pattern, and primary entry points.
@@ -116,7 +116,7 @@ Commit messages and pull request descriptions are explicitly out of scope for th
   4. **Code style and conventions:** Concrete engineering conventions enforced by tooling or established across the codebase.
   5. **Boundaries and prohibitions:** Explicit `MUST` and `MUST NOT` constraints covering protected files (for example, generated code, migrations, lockfiles, secrets), forbidden shortcuts (such as disabling tests or bypassing linters), and mandatory compliance with `./docs/DOCUMENTATION_RULES.md`.
   6. **Authoritative documentation references:** Relative links to `./docs/DOCUMENTATION_RULES.md`, `./README.md`, `./CHANGELOG.md`, and deep technical documentation under `./docs/`.
-- **Consistency with `README.md`:** `AGENTS.md` and `README.md` MUST NOT contain contradictory commands, versions, paths, or behaviors. Shared technical facts MUST be derived from the single authoritative repository configuration (manifests, CI, schemas). Whenever a shared command or prerequisite changes, both files MUST be updated in the same change set, or `AGENTS.md` MUST reference the canonical section while maintaining synchronized agent commands.
+- **Consistency with `README.md`:** `AGENTS.md` and `README.md` MUST NOT contain contradictory commands, versions, paths, or behaviors. Shared technical facts MUST be derived from the single authoritative repository configuration (manifests, local verification configuration, schemas). Whenever a shared command or prerequisite changes, both files MUST be updated in the same change set, or `AGENTS.md` MUST reference the canonical section while maintaining synchronized agent commands.
 
 ### 4.3 CHANGELOG.md
 
@@ -165,7 +165,7 @@ All supplementary documentation files (`CONTRIBUTING.md`, `SECURITY.md`, `CODE_O
 
 - **Heading case and depth:** Every documentation file MUST contain exactly one H1 (`#`) heading at the top. Headings MUST NOT skip levels (for example, `##` directly to `####`), and heading depth MUST NOT exceed H4 (`####`). Headings MUST use sentence case (capitalizing only the first word, proper nouns, acronyms, and exact filenames or code identifiers), except where an external standard defines fixed labels (such as Keep a Changelog category headings).
 - **English variant:** All documentation MUST use American English spelling consistently (for example, `behavior`, `organization`, `sanitization`, `standardize`, `labeled`, `license`).
-- **Badges and emoji policy:** Emoji and decorative Unicode pictographs MUST NOT appear anywhere in repository documentation (including headings, prose, lists, tables, and checklists). Status badges MUST appear only in `README.md`, MUST represent verifiable automated metrics from sanctioned company endpoints (such as CI status, release version, or license), and MUST NOT appear in `AGENTS.md`, `CHANGELOG.md`, or `docs/`.
+- **Badges and emoji policy:** Emoji and decorative Unicode pictographs MUST NOT appear anywhere in repository documentation (including headings, prose, lists, tables, and checklists). Status badges MUST appear only in `README.md`, MUST represent verifiable automated metrics from sanctioned company endpoints (such as release version or license), and MUST NOT appear in `AGENTS.md`, `CHANGELOG.md`, or `docs/`.
 - **Descriptive link text:** Every hyperlink MUST use descriptive anchor text identifying the destination (for example, `[the repository changelog](../CHANGELOG.md)`). Non-descriptive anchor text (`click here`, `here`, `this link`, `read more`) and bare pasted URLs in prose MUST NOT be used (except inside `CHANGELOG.md` reference link definitions or fenced code blocks).
 - **Relative vs. absolute links:** Links to files, anchors, and media within the same repository MUST use relative paths; absolute repository URLs (such as host web URLs pointing to the default branch) MUST NOT be used for intra-repository links. External links MUST use absolute `https://` URLs unless the external destination strictly lacks HTTPS support.
 - **Whitespace and trailing newline:** Every documentation file MUST end with exactly one trailing newline (`\n`) and MUST NOT contain trailing whitespace at the end of any line.
@@ -297,7 +297,7 @@ Before creating or editing `README.md`, `AGENTS.md`, `CHANGELOG.md`, or any file
 Pre-creation and pre-edit checklist:
 
 - [ ] Confirm Section 8.1 pre-flight gate is satisfied.
-- [ ] Inspect manifests, build files, schemas, and CI workflows to gather verified prerequisites, install steps, usage examples, and configuration keys.
+- [ ] Inspect manifests, build files, schemas, and local verification scripts to gather verified prerequisites, install steps, usage examples, and configuration keys.
 - [ ] Inventory existing root docs (`AGENTS.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `SECURITY.md`, `LICENSE`) and `docs/` files for cross-linking.
 - [ ] Identify any existing change logs, collaboration notes, or informal status records in `README.md` requiring migration to `CHANGELOG.md` or removal.
 
@@ -315,7 +315,7 @@ Pre-commit checklist:
 Pre-creation and missing-`AGENTS.md` creation path checklist:
 
 - [ ] Confirm whether root `AGENTS.md` exists; if missing, halt all other documentation edits and create root `AGENTS.md` first.
-- [ ] Inspect actual source files, package manifests, Makefiles/task runners, linter/formatter configs, CI pipelines, and verified docs to extract real commands, structure, and conventions.
+- [ ] Inspect actual source files, package manifests, Makefiles/task runners, linter/formatter configs, local verification scripts, and verified docs to extract real commands, structure, and conventions.
 - [ ] For any missing capability (such as no test suite or linter), record the neutral verifiable fact or omit it—do not invent commands or conventions.
 - [ ] If creating a subdirectory `AGENTS.md`, confirm it adds distinct scope-specific value and does not contradict root `AGENTS.md` or this ruleset.
 

@@ -6,6 +6,10 @@ labels: bug
 assignees: ""
 ---
 
+<!-- SECURITY: Do not open a public issue for a vulnerability or any
+other security problem. Report it privately instead, following
+SECURITY.md: https://github.com/VisionVend/.github/blob/main/SECURITY.md -->
+
 ## What is broken
 
 ## Repo and version
@@ -19,7 +23,14 @@ assignees: ""
 
 ## Observed output
 
-<!-- Paste actual command output or logs, not a summary. Redact any secret values. -->
+<!-- Paste actual command output or logs, not a summary. Before posting,
+redact all sensitive material, not only secret values: credentials,
+passwords, tokens, API keys, private keys, and session cookies; personal
+data (names, email addresses, phone numbers, postal addresses); customer
+or shopper data and payment details; and private network details
+(internal hostnames, private IP addresses, and VPN or tailnet addresses).
+If the material cannot be redacted safely, describe it instead of
+pasting it. -->
 
 ## Expected behavior
 

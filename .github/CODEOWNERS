@@ -1,0 +1,6 @@
+# Organization default community health files.
+# This file lives in the VisionVend .github repository, so it names the
+# default reviewer for the organization default files stored here.
+# The owner is the account that owns this repository.
+
+* @VisionVend
