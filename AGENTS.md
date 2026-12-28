@@ -11,12 +11,17 @@ Languages identified from repository files: No source language was identified fr
 
 ## Repository structure
 
-- `.github/`
-- `docs/`
-- `profile/`
+- `.github/`: `CODEOWNERS`, `PULL_REQUEST_TEMPLATE.md`, and
+  `ISSUE_TEMPLATE/` (`bug_report.md`, `feature_request.md`, `config.yml`)
+- `docs/`: `DOCUMENTATION_RULES.md`
+- `profile/`: `README.md` (the organization profile)
+- `AGENTS.md`
+- `CHANGELOG.md`
 - `CODE_OF_CONDUCT.md`
 - `CONTRIBUTING.md`
+- `LICENSE`
 - `LICENSE-GUIDANCE.md`
+- `README.md`
 - `SECURITY.md`
 ## Code style and conventions
 

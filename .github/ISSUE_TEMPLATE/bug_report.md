@@ -27,7 +27,10 @@ SECURITY.md: https://github.com/VisionVend/.github/blob/main/SECURITY.md -->
 redact all sensitive material, not only secret values: credentials,
 passwords, tokens, API keys, private keys, and session cookies; personal
 data (names, email addresses, phone numbers, postal addresses); customer
-or shopper data and payment details; and private network details
+or shopper data and payment details; device and hardware identifiers
+(device serial numbers, MAC addresses, and device IDs); store
+identifiers (store IDs, site codes, and store names or locations that
+identify a specific store); and private network details
 (internal hostnames, private IP addresses, and VPN or tailnet addresses).
 If the material cannot be redacted safely, describe it instead of
 pasting it. -->
