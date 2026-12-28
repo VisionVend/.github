@@ -16,7 +16,7 @@ anyone filing an issue or proposing a change in a VisionVend repository.
   Describe the problem or opportunity and the change you have in mind,
   so the approach can be agreed before you invest time in it.
 - **Security problems are different.** Do not open a public issue for a
-  vulnerability; follow [the security policy](./SECURITY.md) instead.
+  vulnerability; follow [the security policy](https://github.com/VisionVend/.github/blob/main/SECURITY.md) instead.
 
 ## Proposing a change
 
@@ -54,4 +54,4 @@ from logs or screenshots before posting them.
 
 ## Documentation rules
 
-Contributions MUST follow [the agent handbook](./AGENTS.md) and [the documentation rules](./docs/DOCUMENTATION_RULES.md).
+Contributions MUST follow [the agent handbook](https://github.com/VisionVend/.github/blob/main/AGENTS.md) and [the documentation rules](https://github.com/VisionVend/.github/blob/main/docs/DOCUMENTATION_RULES.md).
