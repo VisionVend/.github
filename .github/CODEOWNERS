@@ -1,6 +1,9 @@
 # Organization default community health files.
 # This file lives in the VisionVend .github repository, so it names the
 # default reviewer for the organization default files stored here.
-# The owner is the account that owns this repository.
+# The owner below is the account that owns and maintains this
+# repository: a GitHub user, verified as an organization member and a
+# repository collaborator with write access. An organization handle on
+# its own is not a valid CODEOWNERS owner.
 
-* @VisionVend
+* @Data-based-eng
