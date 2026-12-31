@@ -15,6 +15,7 @@ Languages identified from repository files: No source language was identified fr
   `ISSUE_TEMPLATE/` (`bug_report.md`, `feature_request.md`, `config.yml`)
 - `docs/`: `DOCUMENTATION_RULES.md`
 - `profile/`: `README.md` (the organization profile)
+- `assets/`: `readme-banner.png` (organization profile banner)
 - `AGENTS.md`
 - `CHANGELOG.md`
 - `CODE_OF_CONDUCT.md`
