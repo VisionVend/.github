@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="VisionVend — Retrofit hardware that turns the case you already own into a secure, cashier-less store.">
+  <rect width="1280" height="640" fill="#090704"/>
+  <rect x="32" y="32" width="1216" height="576" fill="none" stroke="#6D350D" stroke-width="2"/>
+  <line x1="32" y1="32" x2="1248" y2="32" stroke="#FF7A18" stroke-width="4"/>
+  <polygon points="118,72 164,152 72,152" fill="none" stroke="#FFB000" stroke-width="6"/>
+  <polygon points="118,98 141,137 95,137" fill="none" stroke="#FF7A18" stroke-width="5"/>
+  <circle cx="118" cy="126" r="7" fill="#3DFF74"/>
+  <text x="190" y="112" font-family="monospace" font-size="30" font-weight="bold" fill="#3DFF74">VISIONVEND</text>
+  <text x="190" y="150" font-family="monospace" font-size="24" fill="#BE7A35">// .github</text>
+  <text x="72" y="300" font-family="monospace" font-size="54" font-weight="bold" fill="#FFB45F">VISIONVEND</text>
+  <text x="72" y="360" font-family="monospace" font-size="28" fill="#FFC47C">Retrofit hardware that turns the case you already own</text>
+  <text x="72" y="400" font-family="monospace" font-size="28" fill="#FFC47C">into a secure, cashier-less store.</text>
+  <g fill="none" stroke="#BE7A35" stroke-width="2">
+    <rect x="72" y="500" width="130" height="72"/><rect x="84" y="514" width="106" height="34"/><line x1="84" y1="558" x2="190" y2="558" stroke="#FF7A18" stroke-width="3"/>
+    <rect x="232" y="500" width="130" height="72"/><rect x="244" y="514" width="106" height="34"/><line x1="244" y1="558" x2="350" y2="558" stroke="#FF7A18" stroke-width="3"/>
+    <rect x="392" y="500" width="130" height="72"/><rect x="404" y="514" width="106" height="34"/><line x1="404" y1="558" x2="510" y2="558" stroke="#FF7A18" stroke-width="3"/>
+    <rect x="552" y="500" width="130" height="72"/><rect x="564" y="514" width="106" height="34"/><line x1="564" y1="558" x2="670" y2="558" stroke="#FF7A18" stroke-width="3"/>
+    <rect x="712" y="500" width="130" height="72"/><rect x="724" y="514" width="106" height="34"/><line x1="724" y1="558" x2="830" y2="558" stroke="#FF7A18" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke-width="2">
+    <rect x="872" y="500" width="130" height="72" stroke="#BE7A35"/><rect x="884" y="514" width="106" height="34" stroke="#3DFF74"/><line x1="884" y1="558" x2="990" y2="558" stroke="#FF7A18" stroke-width="3"/>
+  </g>
+  <text x="72" y="600" font-family="monospace" font-size="20" fill="#BE7A35">coresapian inc. · Protect the CORE</text>
+</svg>
