@@ -6,6 +6,7 @@ The format is based on Keep a Changelog, and this project adheres to Semantic Ve
 
 ## [Unreleased]
 
+- Rebuilt the repository README as a landing page for the organization profile and community health defaults.
 - Added the VisionVend banner to the organization profile README, with the artwork at `assets/readme-banner.png`.
 - Removed `PUBLIC-READINESS.md` from the public tree.
 - Round 3: added a security policy link, with the private reporting contact, to the organization profile README.
